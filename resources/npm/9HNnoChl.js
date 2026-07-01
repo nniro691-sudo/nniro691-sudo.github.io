@@ -1,0 +1,1 @@
+import{_ as o}from"./DxrvfEqU.js";import{u as t}from"./CoFEa5Yp.js";import{m as r,o as s}from"./B_9ZpJJc.js";import"./DP2QkwJX.js";const i={__name:"course",setup(c){return t({title:"在线课程内容 - 51CTO企业学堂",bodyAttrs:{"data-page":"course-center-course"}}),(a,n)=>{const e=o;return s(),r(e,{kind:"course"})}}};export{i as default};

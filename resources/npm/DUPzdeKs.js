@@ -1,0 +1,1 @@
+import{_ as o}from"./DxrvfEqU.js";import{u as e}from"./CoFEa5Yp.js";import{m as r,o as s}from"./B_9ZpJJc.js";import"./DP2QkwJX.js";const u={__name:"list",setup(a){return e({title:"岗位学习路径 - 51CTO企业学堂",bodyAttrs:{"data-page":"course-center-job"}}),(n,_)=>{const t=o;return s(),r(t,{kind:"job"})}}};export{u as default};

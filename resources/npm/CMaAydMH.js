@@ -1,0 +1,1 @@
+import{_ as t}from"./DxrvfEqU.js";import{u as o}from"./CoFEa5Yp.js";import{m as r,o as n}from"./B_9ZpJJc.js";import"./DP2QkwJX.js";const i={__name:"new",setup(a){return o({title:"新上好课 - 51CTO企业学堂",bodyAttrs:{"data-page":"course-center-new"}}),(s,_)=>{const e=t;return n(),r(e,{kind:"new"})}}};export{i as default};

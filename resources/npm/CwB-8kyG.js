@@ -1,0 +1,1 @@
+import{_ as e}from"./DxrvfEqU.js";import{u as o}from"./CoFEa5Yp.js";import{m as r,o as s}from"./B_9ZpJJc.js";import"./DP2QkwJX.js";const l={__name:"list",setup(a){return o({title:"技能学习专区 - 51CTO企业学堂",bodyAttrs:{"data-page":"course-center-skill"}}),(n,_)=>{const t=e;return s(),r(t,{kind:"skill"})}}};export{l as default};

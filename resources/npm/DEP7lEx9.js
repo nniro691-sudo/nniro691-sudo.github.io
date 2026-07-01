@@ -1,0 +1,1 @@
+import{_ as o}from"./DxrvfEqU.js";import{u as e}from"./CoFEa5Yp.js";import{m as r,o as a}from"./B_9ZpJJc.js";import"./DP2QkwJX.js";const u={__name:"guideHot",setup(c){return e({title:"前沿热门专题 - 51CTO企业学堂",bodyAttrs:{"data-page":"course-center-topic"}}),(n,s)=>{const t=o;return a(),r(t,{kind:"topic"})}}};export{u as default};
