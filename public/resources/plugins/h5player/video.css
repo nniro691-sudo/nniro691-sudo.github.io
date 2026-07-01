@@ -1,0 +1,873 @@
+@charset "UTF-8";
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+/*icon*/
+i.icon-sprite {
+  background: url(/edu/saas/images/icons.png?v=1) no-repeat;
+}
+
+a.btn {
+  display: block;
+  background-color: #00baf2;
+  color: #FFF;
+  line-height: 24px;
+  padding: 0 10px;
+}
+
+a.btn:hover {
+  opacity: 0.8;
+}
+
+.getMote {
+  line-height: 30px;
+  background: #666;
+  text-align: center;
+  cursor: pointer;
+  color: #DDD;
+  display: none;
+  margin-bottom: 30px;
+}
+
+.getMote:hover {
+  background: #999;
+  color: #FFF;
+}
+
+.loadingMore {
+  width: 100%;
+  height: 40px;
+  background: url(/edu/saas/images/lesson_loading.gif) no-repeat center top;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.noMore {
+  padding: 30px 0;
+  text-align: center;
+  color: #333;
+}
+
+.success {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  line-height: 50px;
+  margin-top: -25px;
+  margin-left: -100px;
+  border-radius: 5px;
+  background: #000;
+  color: #FFF;
+  z-index: 50001;
+  text-align: center;
+  display: none;
+}
+
+#v_content.show #v_right {
+  width: 0;
+}
+
+#v_content.show #v_left {
+  right: 0;
+}
+
+#v_content.show #v_middle {
+  right: 0;
+}
+
+.Top {
+  background: #1e1e1e;
+  height: 28px;
+  padding: 10px;
+  line-height: 28px;
+  position: relative;
+  z-index: 999;
+}
+
+.Top a {
+  color: #999;
+}
+
+.Top a:hover {
+  color: #fff;
+}
+
+.Top h1 {
+  max-width: 50%;
+  font-size: 20px;
+  color: #FFF;
+  font-weight: normal;
+  margin-right: 70px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-left: 20px;
+}
+
+.Top button {
+  line-height: 1;
+  padding: 0 30px;
+  color: #FFF;
+  background-color: #da291a;
+  height: 28px;
+}
+
+.Top .lookDescribe {
+  position: relative;
+  cursor: default;
+}
+
+.lessonList {
+  height: 100%;
+}
+
+.lessonList ul {
+  padding-right: 15px;
+}
+
+img {
+  border: 0;
+}
+
+body {
+  font-family: "Microsoft YaHei", "微软雅黑", "SimHei", "宋体";
+  font-size: 14px;
+  color: #666;
+  line-height: 240%;
+  min-width: 1000px;
+  background: #000;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Microsoft YaHei", "微软雅黑", "SimHei", "宋体";
+}
+
+li {
+  list-style: none;
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: #2a4728;
+}
+
+.area {
+  height: auto;
+  zoom: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.clear {
+  clear: both;
+}
+
+.fl {
+  float: left;
+  display: inline;
+}
+
+.fr {
+  float: right;
+  display: inline;
+}
+
+.clear {
+  clear: both;
+  overflow: hidden;
+}
+
+.m_t25 {
+  margin-top: 25px;
+}
+
+.m_t40 {
+  margin-top: 40px;
+}
+
+.m_t50 {
+  margin-top: 50px;
+}
+
+.m_t {
+  margin-top: 30px;
+}
+
+.m_t20 {
+  margin-top: 20px;
+}
+
+.m_t25 {
+  margin-top: 25px;
+}
+
+.m_t5 {
+  margin-top: 5px;
+}
+
+.m_t15 {
+  margin-top: 15px;
+}
+
+.m_t10 {
+  margin-top: 10px;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+.alyout {
+  width: 1000px;
+  margin: auto;
+}
+
+.po {
+  position: relative;
+}
+
+.font18 {
+  font-size: 18px;
+  line-height: 36px;
+}
+
+.font24 {
+  font-size: 24px;
+  line-height: 40px;
+}
+
+.disinlie {
+  display: inline;
+}
+
+.video_bg {
+  background: #040812;
+}
+
+.video_info {
+  color: #fff;
+  position: relative;
+  line-height: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  padding-left: 2%;
+}
+
+.video_info a {
+  color: #fff;
+  font-size: 14px;
+  margin-left: 20px;
+}
+
+
+.tools {
+  position: absolute;
+  width: 370px;
+  background: #1e1e1e;
+  padding: 15px 0 15px 16px;
+  height: 100%;
+  right: 0px;
+  top: 0px;
+  z-index: 2;
+}
+
+.tools_item .mask{
+  position: absolute;
+  /* display: none; */
+  width: 100%;
+  height: 100%;
+  top: 70px;
+  left: 0px;
+  z-index: 9999;
+  background: url(/edu/saas/images/bg80.png);
+}
+
+.tools textarea {
+  width: 330px;
+  padding: 4px;
+  border: 1px solid #222;
+  background: #000;
+  height: 70px;
+  color: #FFF;
+  font-size: 14px;
+  resize: none;
+}
+
+.tools button {
+  height: 30px;
+  width: 80px;
+  line-height: 1;
+  padding: 0;
+  color: #FFF;
+  border: none;
+  cursor: pointer;
+  background-color: #00baf2;
+}
+
+.tools_tab {
+  border-bottom: 1px solid #4d4d4d;
+  overflow: hidden;
+}
+
+.tools_tab ul {
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.tools_tab li {
+  float: left;
+  width: 33%;
+  text-align: center;
+  color: #646464;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.tools_tab li.cur {
+  color: #e0e0e0;
+}
+
+.tools_tab li:hover {
+  color: #e0e0e0;
+}
+
+.tools_tab li.center {
+  border: 1px solid #555;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.tools_item{
+  /* position: relative; */
+}
+
+.tools_main .mask {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  z-index: 9999;
+  background: url(/edu/saas/images/bg80.png);
+}
+
+.videolist h3 {
+  background: #262626;
+  padding-left: 10px;
+  line-height: 30px;
+  color: #999;
+}
+
+.videolist li a {
+  display: inline-block;
+  color: #999;
+  font-size: 14px;
+  max-width: 210px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  line-height: 1;
+}
+
+.videolist li.cur a {
+  color: #fff;
+}
+
+.videolist li span {
+  float: right;
+}
+
+.videolist li .icon-yuandianxiao {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.tool_middle_bar {
+  position: absolute;
+  top: 48%;
+  right: 370px;
+  z-index: 3;
+}
+
+.tool_middle_bar .icon-07jiantouxiangyoufill {
+  font-size: 30px;
+}
+
+.video_main {
+  position: absolute;
+  top: 0px;
+  left: 0;
+  right: 386px;
+  bottom: 0;
+  padding-bottom: 65px;
+}
+
+.video_main div {
+  cursor: pointer;
+}
+
+.PlayPage {
+  min-width: 1000px;
+  position: absolute;
+  left: 0px;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  min-height: 450px;
+  overflow: hidden;
+}
+
+.video_content {
+  position: absolute;
+  left: 0px;
+  top: 50px;
+  bottom: 0px;
+  right: 0px;
+  padding: 0;
+}
+
+.video_msg {
+  color: #e0e0e0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 28px;
+  padding: 16px 10px 16px;
+  border-top: 1px solid #333;
+  line-height: 28px;
+}
+
+.video_msg span,
+.video_msg a {
+  margin-left: 20px;
+}
+
+.video_msg .btn03 {
+  background: #f77268;
+  padding: 0 10px;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 3px;
+  font-family: "Microsoft YaHei", "微软雅黑", "SimHei", "宋体";
+  outline: none;
+  cursor: pointer;
+  line-height: 2;
+}
+
+.video_msg .icon-msnui-download {
+  color: #ffc5c1;
+}
+
+.video_msg .icon-liaotianqingqiu {
+  margin-right: 5px;
+  color: #f77268;
+}
+
+.video_msg a {
+  color: #fff;
+}
+
+.ewm_content {
+  display: none;
+  bottom: 40px;
+  right: 75px;
+  position: absolute;
+  z-index: 99;
+}
+
+.VideoPlay {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 0;
+  bottom: 61px;
+}
+
+.layer_notice, .layer_notice2 {
+  line-height: 40px;
+  padding: 0px 20px;
+  background: #e4fffd;
+  color: #333;
+}
+
+.layer_notice .icon-icon1, .layer_notice2 .icon-icon1 {
+  color: #f77268;
+  font-size: 20px;
+  float: left;
+  margin-top: 0px;
+  display: inline;
+}
+
+.layer_notice .icon-webicon19, .layer_notice2 .icon-webicon19 {
+  color: #4ed4cb;
+  font-size: 24px;
+  line-height: 35px;
+  float: left;
+  margin-top: 3px;
+  display: inline;
+}
+
+.layer_notice2 {
+  background: #fff3f2;
+  display: none;
+}
+
+.layer_notice3 {
+  border-radius: 10px;
+}
+
+.layer_notice3 .icon-iconset0288 {
+  font-size: 100px;
+  color: #ef5151;
+  line-height: 120px;
+}
+
+.layer_notice3 .refl {
+  font-size: 18px;
+  background: #4ed4cb;
+  padding: 0px 30px;
+  line-height: 35px;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 2px;
+  margin-right: 7px;
+}
+
+.layer_notice3 .refl .icon-shuaxin {
+  color: #b5f8f3;
+  font-size: 16px;
+  margin-right: 5px;
+  font-weight: normal;
+}
+
+.layer_notice3 .icon-kefu {
+  font-size: 22px;
+}
+
+.w42p {
+  width: 42%;
+  margin: 0px auto;
+}
+
+.layer_notice4 .icon-yunongtongdanxuanxuanzhong {
+  font-size: 100px;
+  color: #4ed4cb;
+  line-height: 120px;
+}
+
+.layer_notice4 .next {
+  font-size: 18px;
+  background: #4ed4cb;
+  padding: 0px 30px;
+  line-height: 35px;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 2px;
+  margin-right: 7px;
+}
+
+.layer_notice4 .next .icon-jiantou1 {
+  color: #b5f8f3;
+  font-size: 16px;
+  margin-right: 5px;
+  font-weight: normal;
+}
+
+.layer_notice5 .icon-tanhao2tanhao {
+  font-size: 120px;
+  color: #faad14;
+  line-height: 150px;
+}
+
+.layer_notice5 .sqxx, .layer_notice5 .gm {
+  font-size: 18px;
+  background: #4ed4cb;
+  padding: 0px 30px;
+  line-height: 35px;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 2px;
+  margin-right: 7px;
+}
+
+.layer_notice5 .gm {
+  background: #f77268;
+}
+
+.success {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  line-height: 50px;
+  margin-top: -25px;
+  margin-left: -100px;
+  border-radius: 5px;
+  background: #000;
+  color: #FFF;
+  z-index: 50001;
+  text-align: center;
+  display: none;
+}
+
+.notPay {
+  position: absolute;
+  text-align: center;
+  z-index: 10000;
+  width: 100%;
+  left: 0;
+  top: 100px;
+  color: #DDD;
+}
+
+.notPay p {
+  /* color: #f00;
+  font-size: 20px;
+  cursor: default; */
+}
+
+.notPay a {
+  display: inline-block;
+  /* padding: 0 30px; */
+
+  height: 28px;
+  line-height: 28px;
+  padding: 0 10px;
+  margin-top: 20px;
+  border-radius: 3px;
+  outline: none;
+  color: #FFF;
+  background: #f00;
+  cursor: pointer;
+}
+
+.noteCon,
+.questCon {
+  line-height: 30px;
+}
+
+.sendCon {
+  padding: 15px;
+  overflow: hidden;
+}
+
+
+
+.sendCon i,
+.listList i.icon {
+  display: block;
+  float: left;
+  width: 16px;
+  height: 16px;
+}
+
+.sendCon i.check {
+  background-position: 0px -450px;
+  background-color: #000;
+  margin-top: 6px;
+  margin-right: 5px;
+
+}
+
+.RecordTime {
+  font-size: 12px;
+  cursor: default;
+}
+
+.RecordTime:hover i.check {
+  background-position: -50px -400px;
+}
+
+.RecordTime.on i.check {
+  background-position: -50px -350px;
+}
+
+.RecordTime.on:hover i.check {
+  background-position: 0px -350px;
+}
+
+.playingTime {
+  border: 1px solid #222;
+  font-size: 12px;
+  line-height: 14px;
+  margin-top: 7px;
+  margin-left: 10px;
+  padding-right: 5px;
+  background-color: #000;
+}
+
+.playingTime i.icon-sprite.play {
+  width: 16px;
+  height: 16px;
+  margin: -1px;
+  background-position: -444px -97px;
+  border-right: 1px solid #222;
+  margin-right: 5px;
+  position: static;
+  background-color: transparent;
+}
+
+.listTitle {
+  padding: 5px 15px;
+  font-size: 16px;
+  overflow: hidden;
+}
+
+.listTitle p {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.listTitle p.fl.cur,
+.listTitle p.fl:hover {
+  color: #FFF;
+}
+
+.listList {
+  padding: 15px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 200px;
+}
+.listList>ul{
+  padding-bottom: 10px;
+}
+
+.listList li.item {
+  overflow: hidden;
+  padding-left: 55px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.listList li.item>img {
+  width: 44px;
+  height: 44px;
+  border-radius: 100%;
+  background: #999;
+  margin-left: -55px;
+  float: left;
+}
+
+.listList li.item p.date {
+  color: #424242;
+}
+
+.listList li.item p.content {
+  margin: 5px 0;
+  word-wrap: break-word;
+}
+
+.listList li.item .playingTime {
+  margin-left: 0;
+  cursor: pointer;
+}
+
+.listList li.item p.fr.blue {
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.listList li.item .replyList {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.replyList li {
+  padding-left: 40px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 10px
+}
+
+/*2020-02-19, 企业版视频播放页提问回复头像上的VIP标志隐藏 @by shijl*/
+/*
+.replyList li .vipSmall {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  width: 20px;
+  height: 20px;
+  background: url(/edu/saas/images/vip.png) no-repeat left bottom;
+  cursor: pointer;
+}
+ */
+
+.replyList li:first-child {
+  border-top: 1px dashed #333;
+  padding-top: 10px
+}
+
+.replyList li:first-child .vipSmall {
+  top: 22px;
+}
+
+.replyList li>img {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  background: #999;
+  margin-left: -40px;
+  float: left;
+}
+
+.replyList li p.isLec {
+  position: absolute;
+  left: 0px;
+  width: 32px;
+  top: 36px;
+  font-size: 8px;
+  color: red;
+  text-align: center;
+}
+
+.replyList li:first-child p.isLec {
+  top: 46px;
+}
+
+.listList li.item>i.vipSmall {
+  position: absolute;
+  left: 24px;
+  top: 24px;
+  z-index: 5;
+}
+
+
+.reply {
+  margin-top: 10px;
+}
+
+.reply textarea {
+  width: 285px;
+  height: 60px;
+}
+
+.disp-n {
+  display: none;
+}

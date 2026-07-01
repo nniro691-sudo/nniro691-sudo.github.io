@@ -1,0 +1,39 @@
+{
+  "name": "athea-website-node",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev --host 0.0.0.0 --port 9528",
+    "build": "nuxt build",
+    "build:dev": "nuxt generate --dotenv .env.dev",
+    "build:stage": "nuxt generate --dotenv .env.stage",
+    "build:testing": "nuxt generate --dotenv .env.testing",
+    "build:prod": "nuxt generate --dotenv .env.production",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "lint": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.2.8",
+    "@fortawesome/fontawesome-free": "^6.4.0",
+    "nuxt": "^3.21.8",
+    "oxc-parser": "^0.132.0",
+    "vue": "^3.5.0"
+  },
+  "resolutions": {
+    "vue": "3.5.35",
+    "@vue/shared": "3.5.35",
+    "@vue/compiler-core": "3.5.35",
+    "@vue/compiler-dom": "3.5.35",
+    "@vue/compiler-sfc": "3.5.35",
+    "@vue/compiler-ssr": "3.5.35",
+    "@vue/reactivity": "3.5.35",
+    "@vue/runtime-core": "3.5.35",
+    "@vue/runtime-dom": "3.5.35",
+    "@vue/server-renderer": "3.5.35"
+  }
+}

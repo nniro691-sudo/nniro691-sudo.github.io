@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="description"
+			content="51CTO学堂企业版SaaS是依托强大的内容生态资源，教育技术和智能推荐技术，开发出的新一代企业IT培训学习平台，帮助企业快速构建在线学习项目，配合场景化解决方案和专业岗位学习路径，助力企业员工快速提升技能水平，打造高效能技术团队，提高企业的行业竞争力。"
+		/>
+		<meta
+			name="keywords"
+			content="企业培训,企业在线学习平台,数字化转型,数字化人才,CTO\CIO,AIGC,提示词,人工智能,训练营,学习型组织,学习地图,岗位学习地图,新质生产力,信创国产化,国产数据库,考试认证IT培训,编程开发,区块链,大数据,云计算,后端开发,前端开发,移动开发,游戏开发,测试,研发架构,系统运维,数据库,服务器,考试认证,网络安全,物联网,项管,ERP,办公效率,设计产品/运营,职场管理,技术管理,金融财会"
+		/>
+		<meta name="mobile-web-app-capable" content="yes" />
+		<meta
+			name="viewport"
+			content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no"
+		/>
+		<link
+			rel="icon"
+			href="//v1.51cto.com/website-images/resources/common/favicon.ico?t=1604541438240"
+		/>
+		<script src="//v1.51cto.com/athena-resources/plugins/jq.3.2.js?t=1604541438240"></script>
+		<script id="CTO51_SAAS_CONFIG">
+			!(function() {
+				var $_CTO51_CONFIG = window.$_CTO51_CONFIG || {}
+				var config = {
+					api: '//b-api.51cto.com',
+
+					cdn: '//v1.51cto.com/website-images/resources/'
+				}
+				for (var key in config) {
+					$_CTO51_CONFIG[key] = config[key]
+				}
+				window.$_CTO51_CONFIG = $_CTO51_CONFIG
+			})()
+		</script>
+		<title>APP下载 - 数字化人才培养 - 51CTO学堂企业版</title></head
+	><style>
+		* {
+			padding: 0;
+			margin: 0;
+		}
+		.tip {
+			width: 100%;
+			max-width: 1000px;
+			margin: 0 auto;
+			display: none;
+		}
+		.tip img {
+			width: 100%;
+			height: auto;
+		}
+		.ft {
+			font-size: 24px;
+			font-weight: 600px;
+		}
+	</style>
+	<body>
+		<div class="tip">
+			<img
+				src="//v1.51cto.com/athena-resources/app/app-down-load-tip@3x.jpg?t=1604541438240"
+				alt=""
+			/>
+		</div>
+	</body>
+	<script>
+		!(function() {
+			var ifMobile = isMobile()
+			if (!ifMobile) {
+				$('body')
+					.addClass('ft')
+					.html('请用移动端打开')
+				return false
+			}
+			if (showTip()) {
+				$('.tip').show()
+				return false
+			}
+
+			dl()
+			/// 下载
+			function dl() {
+				var u = navigator.userAgent
+				var isAndroid = u.indexOf('Android') > -1 || u.indexOf('Linux') > -1 //g
+				let isIOS = !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/) //ios终端
+				var _a = document.createElement('A')
+				if (isAndroid) {
+					getDLInfo('android', function(data) {
+						_a.setAttribute('href', data.url)
+						_a.setAttribute('download', '51CTO学堂.sdk')
+						_a.click()
+					})
+				} else {
+					getDLInfo('ios', function(data) {
+						_a.setAttribute('href', data.url)
+						_a.click()
+					})
+				}
+			}
+
+			function getDLInfo(platform, cb) {
+				$.ajax({
+					url: window.$_CTO51_CONFIG.api + '/app/version/check',
+					headers: {
+						'X-Server-Platform': platform
+					},
+					method: 'GET',
+					dataType: 'json',
+					success: function(res) {
+						console.log(res)
+						if (res.errCode === 0) {
+							cb && cb(res.data)
+						}
+					}
+				})
+			}
+			/// 判断是否应用内部浏览器
+			function showTip() {
+				var ua = navigator.userAgent.toLowerCase()
+
+				if (ua.indexOf(' qq') > -1 && ua.indexOf('mqqbrowser') < 0) {
+					//qq内置浏览器
+					return true
+				}
+				// if(ua.indexOf('mqqbrowser')> -1 && ua.indexOf(" qq")<0){
+				//     //qq浏览器
+				//     return true;
+				// }
+				if (ua.match(/MicroMessenger/i) == 'micromessenger') {
+					//微信浏览器
+					return true
+				}
+				return false
+			}
+
+			/// 判断是否移动端
+			function isMobile() {
+				if (/(iPhone|iPad|iPod|iOS|Android)/i.test(navigator.userAgent) || navigator.maxTouchPoints > 0) {
+					//移动端
+					return true
+				}
+				return false
+			}
+		})()
+	</script>
+</html>

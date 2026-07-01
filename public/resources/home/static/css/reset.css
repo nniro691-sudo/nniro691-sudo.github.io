@@ -1,0 +1,158 @@
+@charset "UTF-8";
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, Helvetica Neue, Helvetica, Arial, PingFang SC, Hiragino Sans GB, Microsoft Yahei, STHeiti, SimSun, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  color: #333333;
+  display: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul {
+  font-weight: normal;
+  margin: 0;
+  padding: 0;
+}
+
+i,
+u,
+em,
+s {
+  font-style: normal;
+}
+
+ul li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  outline: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+a:focus {
+  outline: 0;
+}
+
+a:link,
+a:visited {
+  color: #333333;
+  text-decoration: none;
+}
+
+a img {
+  border: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+input,
+textarea,
+select {
+  outline: none;
+  font-family: DroidSans, DroidSansFallback, Arial, "Microsoft YaHei";
+}
+
+
+
+input {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+input,
+textarea {
+
+  -webkit-user-select: auto !important;
+
+  -khtml-user-select: auto !important;
+
+  -moz-user-select: auto !important;
+
+  -ms-user-select: auto !important;
+
+  -o-user-select: auto !important;
+
+  user-select: auto !important;
+
+}
+
+.clear:after {
+  display: block;
+  content: "";
+  clear: both;
+}
+
+.floatRight {
+  float: right;
+}
+
+.layui-form-checked[lay-skin=primary] i {
+  border-color: #125CFB !important;
+  background-color: #125CFB;
+  color: #fff;
+}
+
+.layui-form-checkbox[lay-skin=primary]:hover i {
+  border-color: #125CFB;
+}
+
+
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+  color: #999;
+}
+
+input:-moz-placeholder,
+textarea:-moz-placeholder {
+  color: #999;
+}
+
+input::-moz-placeholder,
+textarea::-moz-placeholder {
+  color: #999;
+}
+
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+  color: #999;
+}
+
+.bolder {
+  font-weight: bolder;
+}
+
+
+.layui-form-select dl dd.layui-this {
+  background: #125CFB;
+}
+
+#captcha ._nc .stage1 .bg-green {
+  background-color: #125cfb;
+}
+
+#captcha ._nc .icon-ok {
+  color: #125cfb;
+}
+
+#captcha ._nc .stage3 .menu.refresh {
+  left: 0;
+}
+
+::-ms-clear,::-ms-reveal{display:none;}

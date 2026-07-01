@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["./*"],
+      "@/*": ["./*"]
+    },
+    "types": ["vue"]
+  },
+  "include": [
+    "app.vue",
+    "nuxt.config.ts",
+    "components/**/*.vue",
+    "composables/**/*",
+    "data/**/*",
+    "layouts/**/*.vue",
+    "pages/**/*.vue"
+  ]
+}
